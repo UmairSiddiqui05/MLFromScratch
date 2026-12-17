@@ -1,0 +1,28 @@
+{
+  "task1_split": {
+    "pool": 15000,
+    "train": 11800,
+    "val": 1600,
+    "test": 1600,
+    "test_fraction": 0.1067,
+    "test_examples_also_in_train_or_val": 0,
+    "ok": true
+  },
+  "task1_params": 686378,
+  "task1_param_cap": 1000000,
+  "task1_param_ok": true,
+  "task1_held_out_test_acc": 0.8625,
+  "task2_split": {
+    "pool": 25000,
+    "train": 18999,
+    "val": 3001,
+    "test": 3000,
+    "test_fraction": 0.12,
+    "test_examples_also_in_train_or_val": 0,
+    "ok": true
+  },
+  "task2_params": 744770,
+  "task2_param_cap": 1000000,
+  "task2_param_ok": true,
+  "task2_held_out_test_acc": 0.8806666666666667
+}
